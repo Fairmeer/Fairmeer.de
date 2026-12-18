@@ -29,34 +29,37 @@
     .logo-container {
       max-width: 600px;
       width: 100%;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     img {
       width: 100%;
       height: auto;
       display: block;
+      /* Zieht das Fast-Schwarz im GIF nahtlos auf echtes #000000 */
+      filter: contrast(1.1) brightness(0.95);
+      mix-blend-mode: screen;
     }
     h1 {
-      font-size: 1.6rem;
+      font-size: 1.65rem;
       font-weight: 300;
       letter-spacing: 0.12em;
       color: #FFFFFF;
-      margin-top: 12px;
-      margin-bottom: 8px;
-    }
-    .subline {
-      font-size: 0.72rem;
-      font-weight: 300;
-      letter-spacing: 0.28em;
-      color: #9E9E9E;
-      text-transform: uppercase;
-      margin-bottom: 32px;
+      margin-top: 8px;
+      margin-bottom: 18px;
     }
     .coming-soon {
-      font-size: 0.85rem;
+      font-size: 0.9rem;
       font-weight: 300;
       letter-spacing: 0.35em;
       color: #9E9E9E;
+      text-transform: uppercase;
+      margin-bottom: 44px;
+    }
+    .footer-line {
+      font-size: 0.68rem;
+      font-weight: 300;
+      letter-spacing: 0.28em;
+      color: #777777;
       text-transform: uppercase;
     }
   </style>
@@ -66,7 +69,7 @@
     <img src="Fairdeckt_landing_Page.gif" alt="Fairdeckt – Vermeer Motiv">
   </div>
   <h1>Fairdeckt is the new black.</h1>
-  <div class="subline">Datenschutz by Design · Fairmeer</div>
   <p class="coming-soon">Coming soon</p>
+  <p class="footer-line">Datenschutz by Design · Fairmeer</p>
 </body>
 </html>
